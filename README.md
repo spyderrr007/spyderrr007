@@ -2,29 +2,31 @@
 <a href="https://rrmportfolio.vercel.app">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/spyderrr007/spyderrr007/main/assets/banner-dark.svg" />
-    <img src="https://raw.githubusercontent.com/spyderrr007/spyderrr007/main/assets/banner-light.svg" alt="Rishi Raj Maheshwari. With great power comes a rate limit." width="100%" />
+    <img src="https://raw.githubusercontent.com/spyderrr007/spyderrr007/main/assets/banner-light.svg" alt="Rishi Raj Maheshwari. Catches bugs for a living." width="100%" />
   </picture>
 </a>
 </p>
 
-I’m a software engineer at **Hevo Data**. I build the connectors that move business data, then check that all of it arrived.
+I’m a software engineer at **Hevo Data**, where I build the plumbing that gets companies’ data out of their apps and safely to the other side. If I’ve done it right, nobody ever thinks about me.
 
-AI agents help with the code. They’re fast, and just as confident when they’re wrong, so I still do the checking.
+Best catch so far: a payments API that handed over exactly 10,000 records every time and never mentioned there were more.
 
-**[Portfolio](https://rrmportfolio.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/rrm007/)** · **[X](https://x.com/rishirajm_007)** · **[Codeforces](https://codeforces.com/profile/spyder_7)** · **[CodeChef](https://www.codechef.com/users/rishirajm007)**
+AI agents help me write the code. I’m the adult supervision.
 
-### Now spinning
+**Swing by:** [Portfolio](https://rrmportfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/rrm007/) · [X](https://x.com/rishirajm_007) · [Codeforces](https://codeforces.com/profile/spyder_7) · [CodeChef](https://www.codechef.com/users/rishirajm007)
 
-**[Recall](https://github.com/spyderrr007/recall)** is a Mac app that searches your notes, code, PDFs and screenshots by what they say. It runs on your Mac, with no account or API key.
+### Currently tangled in
 
-### Things I’ve built
+**[Recall](https://github.com/spyderrr007/recall)**, a Mac app for people who know they saved it *somewhere*. It searches your notes, code, PDFs and even screenshots by what they say. No account, no API key, no “where did I put that”.
 
-- **[Archive-Mind](https://github.com/spyderrr007/Archive-Mind)**: finds the right one of 1,500+ academic projects from a vague description, because it matches on meaning.<br /><sub>Python · FastAPI · BERT · FAISS</sub>
-- **[Connect 4](https://github.com/spyderrr007/connect_4)**: live, against another person. If nobody joins, a bot fills the seat, so you can still lose.<br /><sub>Go · React · WebSockets · Kafka</sub>
-- **[AI Resume Builder](https://github.com/spyderrr007/resume-builder)**: a résumé editor with live preview and PDF export. Gemini helps with the words. You supply the career.<br /><sub>Next.js · Supabase · Gemini AI</sub>
-- **[Realtime Poll](https://github.com/spyderrr007/realtime-poll)**: timed classroom polls. Refresh all you like: the clock keeps its place, and everyone still gets one vote.<br /><sub>TypeScript · Socket.IO · MongoDB</sub>
+### Things I’ve spun up
 
-### My web of tools
+- **[Archive-Mind](https://github.com/spyderrr007/Archive-Mind)**: describe a project badly and it still finds the right one out of 1,500+. It searches by meaning, so vague is fine.<br /><sub>Python · FastAPI · BERT · FAISS</sub>
+- **[Connect 4](https://github.com/spyderrr007/connect_4)**: play a stranger, live. If nobody turns up, a bot takes the seat. It only knows three rules, and that’s usually enough.<br /><sub>Go · React · WebSockets · Kafka</sub>
+- **[AI Resume Builder](https://github.com/spyderrr007/resume-builder)**: Gemini polishes the wording and you get a clean PDF. You still have to have done the work.<br /><sub>Next.js · Supabase · Gemini AI</sub>
+- **[Realtime Poll](https://github.com/spyderrr007/realtime-poll)**: classroom polls on a timer. Refreshing won’t buy you more time, and it definitely won’t buy you a second vote.<br /><sub>TypeScript · Socket.IO · MongoDB</sub>
+
+### Web fluid
 
 <p>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" title="Java" width="36" height="36" />&nbsp;
@@ -43,10 +45,10 @@ AI agents help with the code. They’re fast, and just as confident when they’
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opentelemetry/opentelemetry-original.svg" alt="OpenTelemetry" title="OpenTelemetry" width="36" height="36" />&nbsp;
 </p>
 
-### Off duty
+### Secret identity (badly kept)
 
-I started coding in 8th standard and never found a reason to stop. 750+ solved problems later, I’m an Expert on Codeforces (peak 1754) and 5-star on CodeChef (peak 2071).
+Coding since 8th standard. I do competitive programming to stay humble, and it works: **Expert** on Codeforces (peak 1754), **5-star** on CodeChef (peak 2071), 750+ problems down.
 
-The rest of the time it’s shooters, story games and films that began as comics. *The Amazing Spider-Man* was my first Spider-Man, which explains the banner.
+When I log off, I log into something else: shooters when I want chaos, story games when I want a plot. Marvel first, DC very welcome. *The Amazing Spider-Man* was my first Spider-Man, and you may have noticed it left a mark.
 
-<sub>I wrote the code. The spider takes credit for the web.</sub>
+<sub>No spiders were harmed in the making of this README. Several bugs were.</sub>
