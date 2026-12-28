@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 536 150" role="img" aria-labelledby="t">
+<title id="t">X</title>
+<style>.u{animation:u 2.4s ease-in-out infinite}@keyframes u{50%{opacity:.3}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="534" height="148" rx="16" fill="#0a0406" stroke="#2c0d15" stroke-width="2"/>
+<g transform="translate(224.8 50) scale(1.45)"><path transform="translate(1.500 1.500) scale(1.200)" fill="#f7eef0" d="M18.244 2.250h3.308l-7.227 8.260 8.502 11.240H16.170l-5.214-6.817L4.990 21.750H1.680l7.730-8.835L1.254 2.250H8.080l4.713 6.231zm-1.161 17.520h1.833L7.084 4.126H5.117z"/></g><path transform="translate(290.8 84)" d="M1.3 -0.0L7.4 -12.2L1.5 -24.1L6.1 -24.1L10.2 -15.3L14.4 -24.1L18.9 -24.1L13.0 -12.1L19.1 -0.0L14.4 -0.0L10.2 -9.0L5.9 -0.0Z" fill="#f7eef0"/><rect class="u" style="animation-delay:0.00s" x="290.8" y="100" width="7.2" height="5" rx="1.500" fill="#f23a57"/><rect class="u" style="animation-delay:0.12s" x="301.0" y="100" width="7.2" height="5" rx="1.500" fill="#f23a57"/>
+</svg>

@@ -1,54 +1,42 @@
-<p>
-<a href="https://rrmportfolio.vercel.app">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/spyderrr007/spyderrr007/main/assets/banner-dark.svg" />
-    <img src="https://raw.githubusercontent.com/spyderrr007/spyderrr007/main/assets/banner-light.svg" alt="Rishi Raj Maheshwari. Catches bugs for a living." width="100%" />
-  </picture>
-</a>
+<p align="center">
+  <a href="https://rrmportfolio.vercel.app"><img src="https://raw.githubusercontent.com/spyderrr007/spyderrr007/main/assets/hero.svg" alt="SPYDERRR in red squares, beside a hooded, masked hacker at a laptop. Rishi Raj Maheshwari, software engineer at Hevo Data. Catches bugs for a living." width="100%" /></a>
 </p>
-
-I’m a software engineer at **Hevo Data**, where I build the plumbing that gets companies’ data out of their apps and safely to the other side. If I’ve done it right, nobody ever thinks about me.
-
-Best catch so far: a payments API that handed over exactly 10,000 records every time and never mentioned there were more.
-
-AI agents help me write the code. I’m the adult supervision.
-
-**Swing by:** [Portfolio](https://rrmportfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/rrm007/) · [X](https://x.com/rishirajm_007)
-
-### Currently tangled in
-
-**[Recall](https://github.com/spyderrr007/recall)**, a Mac app for people who know they saved it *somewhere*. It searches your notes, code, PDFs and even screenshots by what they say. No account, no API key, no “where did I put that”.
-
-### Things I’ve spun up
 
 <p align="center">
-  <a href="https://github.com/spyderrr007/Archive-Mind"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/spyderrr007/spyderrr007/main/assets/card-archive-mind-dark.svg" /><img src="https://raw.githubusercontent.com/spyderrr007/spyderrr007/main/assets/card-archive-mind-light.svg" alt="Archive-Mind. Semantic search over 1,500+ academic projects. Describe one vaguely and it still turns up. Built with Python, FastAPI, BERT, FAISS." width="410" /></picture></a>
-  <a href="https://github.com/spyderrr007/connect_4"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/spyderrr007/spyderrr007/main/assets/card-connect-4-dark.svg" /><img src="https://raw.githubusercontent.com/spyderrr007/spyderrr007/main/assets/card-connect-4-light.svg" alt="Connect 4. Real-time multiplayer over WebSockets. If nobody joins, a bot takes the seat. Built with Go, React, PostgreSQL, Kafka." width="410" /></picture></a>
-  <a href="https://github.com/spyderrr007/resume-builder"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/spyderrr007/spyderrr007/main/assets/card-resume-builder-dark.svg" /><img src="https://raw.githubusercontent.com/spyderrr007/spyderrr007/main/assets/card-resume-builder-light.svg" alt="AI Resume Builder. Résumé editor with live preview and PDF export. Gemini helps with the wording. Built with Next.js, Supabase, Gemini AI." width="410" /></picture></a>
-  <a href="https://github.com/spyderrr007/realtime-poll"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/spyderrr007/spyderrr007/main/assets/card-realtime-poll-dark.svg" /><img src="https://raw.githubusercontent.com/spyderrr007/spyderrr007/main/assets/card-realtime-poll-light.svg" alt="Realtime Poll. Timed classroom polls with live results. One vote each, however often you refresh. Built with TypeScript, Socket.IO, MongoDB." width="410" /></picture></a>
+  <img src="https://raw.githubusercontent.com/spyderrr007/spyderrr007/main/assets/about.svg" alt="About, as a git log. feat: Recall, search for Mac (Dec 2026). feat: data connectors at Hevo Data (May 2026). fix: payments API hiding record 10,001 (2026). test: AI-written patches at AirDawg Labs (Jan 2026). perf: college site, load time halved (2023-25). merge: 7+ pull requests to open source (2023-25)." width="100%" />
 </p>
 
-### Web fluid
-
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" title="Java" width="36" height="36" />&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" width="36" height="36" />&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original-wordmark.svg" alt="Go" title="Go" width="36" height="36" />&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="36" height="36" />&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="Swift" title="Swift" width="36" height="36" />&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" title="FastAPI" width="36" height="36" />&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" width="36" height="36" />&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" title="React" width="36" height="36" />&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="Next.js" title="Next.js" width="36" height="36" />&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="36" height="36" />&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" title="MongoDB" width="36" height="36" />&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="NGINX" title="NGINX" width="36" height="36" />&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/grafana/grafana-original.svg" alt="Grafana" title="Grafana" width="36" height="36" />&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opentelemetry/opentelemetry-original.svg" alt="OpenTelemetry" title="OpenTelemetry" width="36" height="36" />&nbsp;
+<p align="center">
+  <img src="https://raw.githubusercontent.com/spyderrr007/spyderrr007/main/assets/stack.svg" alt="Stack: Java, Python, Go, TypeScript, JavaScript, C++, Swift, Kotlin, Spring, FastAPI, Node.js, React, Next.js, Tailwind, PostgreSQL, MySQL, MongoDB, Redis, Kafka, Supabase, Docker, GCP, NGINX, Grafana. AI: LangGraph, LangChain, RAG, MCP servers, LLM evaluation. Ops: AWS, OpenTelemetry, GitHub Actions, gRPC, Temporal." width="100%" />
 </p>
 
-### Secret identity (badly kept)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/spyderrr007/spyderrr007/main/assets/impact.svg" alt="Impact: 7 connectors, 101 production tickets, 350+ tables, 1M+ requests a month. Languages in public repos: TypeScript 50%, Swift 18%, JavaScript 13%, Python 6%, Other 13%." width="100%" />
+</p>
 
-I’ve been coding since 8th standard and never found a reason to stop. When I do log off, I log into something else: shooters when I want chaos, story games when I want a plot. Marvel first, DC very welcome. *The Amazing Spider-Man* was my first Spider-Man, and you may have noticed it left a mark.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/spyderrr007/spyderrr007/main/assets/streak.svg" alt="97 contributions in the last year. Current streak 2 days. Longest streak 3 days, Jul 1 to Jul 3. As of 28 December 2026." width="100%" />
+</p>
 
-<sub>No spiders were harmed in the making of this README. Several bugs were.</sub>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/spyderrr007/spyderrr007/main/assets/projects.svg" alt="Projects" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/spyderrr007/recall"><img src="https://raw.githubusercontent.com/spyderrr007/spyderrr007/main/assets/repo-recall.svg" alt="recall: Searches your Mac: notes, code, PDFs and screenshots. No account, no API key. Swift." width="410" /></a>
+  <a href="https://github.com/spyderrr007/Archive-Mind"><img src="https://raw.githubusercontent.com/spyderrr007/spyderrr007/main/assets/repo-archive-mind.svg" alt="archive-mind: Semantic search over 1,500+ projects. Describe one vaguely, it still turns up. TypeScript, Python, FastAPI, BERT, FAISS." width="410" /></a>
+  <a href="https://github.com/spyderrr007/connect_4"><img src="https://raw.githubusercontent.com/spyderrr007/spyderrr007/main/assets/repo-connect-4.svg" alt="connect-4: Real-time multiplayer over WebSockets. If nobody joins, a bot takes the seat. Go, React, PostgreSQL, Kafka." width="410" /></a>
+  <a href="https://github.com/spyderrr007/resume-builder"><img src="https://raw.githubusercontent.com/spyderrr007/spyderrr007/main/assets/repo-resume-builder.svg" alt="ai-resume-builder: Résumé editor with live preview and PDF. Gemini helps with the wording. TypeScript, Next.js, Supabase, Gemini AI." width="410" /></a>
+  <a href="https://github.com/spyderrr007/realtime-poll"><img src="https://raw.githubusercontent.com/spyderrr007/spyderrr007/main/assets/repo-realtime-poll.svg" alt="realtime-poll: Timed classroom polls, live results. One vote each. Refreshing won’t help. TypeScript, Socket.IO, MongoDB." width="410" /></a>
+  <a href="https://github.com/spyderrr007/Chat-Zen"><img src="https://raw.githubusercontent.com/spyderrr007/spyderrr007/main/assets/repo-chat-zen.svg" alt="chat-zen: Native Android chat, with video calls. Friends join with a room ID. Kotlin, Firebase, Jitsi Meet." width="410" /></a>
+</p>
+
+<p align="center">
+  <a href="https://rrmportfolio.vercel.app"><img src="https://raw.githubusercontent.com/spyderrr007/spyderrr007/main/assets/link-portfolio.svg" alt="Portfolio" width="268" /></a>
+  <a href="https://www.linkedin.com/in/rrm007/"><img src="https://raw.githubusercontent.com/spyderrr007/spyderrr007/main/assets/link-linkedin.svg" alt="LinkedIn" width="268" /></a>
+  <a href="https://x.com/rishirajm_007"><img src="https://raw.githubusercontent.com/spyderrr007/spyderrr007/main/assets/link-x.svg" alt="X" width="268" /></a>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/spyderrr007/spyderrr007/main/assets/push.svg" alt="Off duty: shooters, story games and Marvel. Then git push origin main: everything up-to-date." width="100%" />
+</p>
